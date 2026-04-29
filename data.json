@@ -1,0 +1,60 @@
+{
+    "6613742207": {
+        "income": {
+            "uzs": 100
+        },
+        "expense": {},
+        "categories": {},
+        "has_income": true,
+        "history": [
+            {
+                "type": "income",
+                "amount": 100,
+                "currency": "uzs",
+                "payment": "cash",
+                "category": "прочее",
+                "date": "28.04.2026"
+            }
+        ],
+        "lang": "ru"
+    },
+    "6613742207": {
+        "income": {
+            "uzs": 15100
+        },
+        "expense": {
+            "uzs": 20
+        },
+        "categories": {
+            "прочее": 20
+        },
+        "has_income": true,
+        "history": [
+            {
+                "type": "income",
+                "amount": 100,
+                "currency": "uzs",
+                "payment": "cash",
+                "category": "прочее",
+                "date": "28.04.2026"
+            },
+            {
+                "type": "expense",
+                "amount": 20,
+                "currency": "uzs",
+                "payment": "cash",
+                "category": "прочее",
+                "date": "28.04.2026"
+            },
+            {
+                "type": "income",
+                "amount": 15000,
+                "currency": "uzs",
+                "payment": "cash",
+                "category": "прочее",
+                "date": "28.04.2026"
+            }
+        ],
+        "lang": "ru"
+    }
+}
